@@ -1,0 +1,4 @@
+2026-12-20 22:17:44,370 [INFO] course_tracker.storage: Файл data/state.json не найден, создаём пустой курс
+2026-12-20 22:19:07,956 [INFO] course_tracker.course: Зарегистрирован студент s001
+2026-12-20 22:19:19,368 [INFO] course_tracker.storage: Состояние сохранено в data/state.json
+2026-12-23 02:48:23,468 [INFO] course_tracker.storage: Состояние сохранено в data/state.json

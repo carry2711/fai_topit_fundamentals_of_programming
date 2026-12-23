@@ -1,0 +1,14 @@
+{
+  "students": [
+    {
+      "student_id": "s001",
+      "full_name": "Анна Смирнова",
+      "group": "P3120",
+      "registered_at": "2026-12-20 22:19:07",
+      "active": true
+    }
+  ],
+  "laboratories": [],
+  "submissions": [],
+  "attempt_counters": {}
+}
